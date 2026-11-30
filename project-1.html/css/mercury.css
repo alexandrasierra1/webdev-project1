@@ -1,0 +1,219 @@
+/* Style for the Mercury page */
+
+#mercury {
+    background-color: #1c1b19;
+}
+
+/* Main heading */
+
+#mercury h1 {
+    font-family: Bebas Neue, sans-serif;
+    font-size: 35px;
+    letter-spacing: 0px;
+    margin-bottom: 1px;
+    color: #e9e6e0;
+    text-align: left;
+}
+
+/* Section headings */
+
+#mercury h2 {
+    font-family: germania-one, sans-serif;
+    color: #e9e6e0;
+    font-size: 30px;
+    text-align: left;
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+    padding: 10px 20px;
+    margin-bottom: 5px;
+}
+
+#mercury h3 {
+    font-family: germania-one, sans-serif;
+    color: #e9e6e0;
+    font-size: 30px;
+    margin-bottom: -10px;
+}
+
+#mercury h4 {
+    font-family: germania-one, sans-serif;
+    color: #e9e6e0;
+    font-size: 20px;
+}
+
+#mercury h5 {
+    font-family: germania-one, sans-serif;
+    color: #e9e6e0;
+    font-size: 30px;
+    text-align: left;
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+    padding: 0 30px;
+    margin-bottom: 5px;
+}
+
+/* Paragraphs */
+
+#mercury p {
+    font-family: Work Sans, sans-serif;
+    font-size: 18px;
+    color: #e9e6e0;
+    margin-bottom: 20px;
+}
+
+#mercury .p2 {
+    font-family: Work Sans, sans-serif;
+    font-size: 18px;
+    text-align: left;
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+    padding: 0 30px;
+    color: #e9e6e0;
+}
+
+#mercury .p3 {
+    font-family: Work Sans, sans-serif;
+    font-size: 18px;
+    color: #e9e6e0;
+}
+
+#mercury .p5 {
+    font-family: Work Sans, sans-serif;
+    font-size: 18px;
+    text-align: left;
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+    padding: 0 30px;
+    color: #e9e6e0;
+}
+
+/* Navigation bar */
+
+#mercury ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #1c1b19;
+}
+
+#mercury ul li a {
+    display: block;
+    color: #e9e6e0;
+    text-align: center;
+    padding: 12px 14px;
+    text-decoration: none;
+}
+
+#mercury ul li a:hover {
+    background-color: #3a3733;
+}
+
+/* Header Flexbox */
+
+#mercury .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 30px;
+}
+
+#mercury .page-header {
+    flex: 1;
+    text-align: left;
+    max-width: 500px;
+}
+
+#mercury .header-image img {
+    width: 350px;
+    height: auto;
+}
+
+/* Mercury Section */
+
+#mercury-section {
+    padding: 30px;
+    color: #e9e6e0;
+}
+
+/* Day and Night Image */
+
+#mercury .img2 {
+    width: 150px;
+    cursor: pointer;
+    transition: transform 0.3s, filter 0.3s;
+}
+
+#mercury .img2:hover {
+    transform: scale(1.1);
+}
+
+/* Night appearance */
+
+#mercury .img2.night {
+    filter: brightness(35%) grayscale(40%);
+}
+
+/* Flexbox Layout */
+
+#mercury .mercury-java {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: -20px;
+}
+
+#mercury .text-content {
+    flex: 0 1 500px;
+    max-width: 500px;
+    text-align: left;
+    margin-top: -30px;
+    margin-left: -100px;
+}
+
+#mercury .mercury-nextfact {
+    flex: 0 1 250px;
+    text-align: center;
+}
+
+/* Button */
+
+#mercury button {
+    background-color: #3a3733;
+    color: #e9e6e0;
+    border: 2px solid #b1b1b2;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: JetBrains Mono, monospace;
+}
+
+#mercury button:hover {
+    background-color: #b1b1b2;
+    color: #1c1b19;
+}
+
+/* Bottom Image */
+
+#mercury .bottom-img {
+    display: block;
+    width: 550px;
+    height: 250px;
+    object-fit: contain;
+    margin: 0 auto;
+    padding-bottom: 30px;
+}
+
+/* return to home page */
+
+#mercury a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #e9e6e0;
+    font-family: Krungthep, sans-serif;
+    padding-bottom: 30px;
+}

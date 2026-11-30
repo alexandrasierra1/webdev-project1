@@ -1,0 +1,122 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Mars</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/mars.css">
+    </head>
+
+    <body id="mars">
+
+        <!-- Navigation bar -->
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="sun.html">Sun</a></li>
+            <li><a href="moon.html">Moon</a></li>
+            <li><a href="mercury.html">Mercury</a></li>
+            <li><a href="venus.html">Venus</a></li>
+            <li><a href="earth.html">Earth</a></li>
+            <li><a href="mars.html">Mars</a></li>
+            <li><a href="jupiter.html">Jupiter</a></li>
+            <li><a href="saturn.html">Saturn</a></li>
+            <li><a href="uranus.html">Uranus</a></li>
+            <li><a href="neptune.html">Neptune</a></li>
+        </ul>
+
+        <!-- header flexbox -->
+        <div class="container">
+
+            <div class="page-header">
+                <h1>Mars</h1>
+                <p>
+                    Mars is often called the Red Planet because
+                    of its reddish appearance.
+                </p>
+            </div>
+
+            <div class="header-image">
+                <img src="images/mars1.jpg" alt="Picture of Mars">
+            </div>
+
+        </div>
+
+        <!-- About Mars -->
+        <h2>About Mars</h2>
+
+        <p class="p2">
+            Mars is the fourth planet from the Sun and is often referred
+            to as the "Red Planet" due to its reddish appearance. It has
+            the largest volcano and canyon in the solar system, and
+            is the most searched planet for signs of past or present life.
+        </p>
+
+        <!-- Mars information and calculator -->
+        <section id="mars-section">
+
+            <div class="mars-java">
+
+                <!-- Text on the left -->
+                <div class="text-content">
+                    <h3>How Old Would You Be on Mars?</h3>
+
+                    <p class="p3">
+                        A year on Mars is about 687 Earth days.
+                        Since Mars takes longer to orbit the Sun,
+                        your age in Martian years would be different
+                        from your age on Earth.
+                    </p>
+                </div>
+
+                <!-- Calculator on the right -->
+                <div class="mars-calculator">
+
+                    <h4>Mars Age Calculator</h4>
+
+                    <label for="ageInput">
+                        Enter your age on Earth:
+                    </label>
+
+                    <input
+                        type="number"
+                        id="ageInput"
+                        min="0"
+                        step="1"
+                        placeholder="Your age"
+                    >
+
+                    <button onclick="calculateMarsAge()">
+                        Calculate
+                    </button>
+
+                    <p id="marsAgeResult"></p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!--last info section-->
+        <h5>Climate</h5>
+        <p class="p5">
+            On average, the temperature on Mars is about -80 degrees
+             Fahrenheit / -60 degrees Celsius. In winter, temperatures 
+             can get down to -195 degrees F / -125 degrees C. Mars 
+             has the largest dust storms in the Solar 
+             System, reaching speeds of over 160 km/h (100 mph). These 
+             can vary from a storm over a small area, to gigantic storms 
+             that cover the entire planet. They tend to occur when Mars 
+             is closest to the Sun, increasing global temperature.
+        </p>
+        
+        <img class="bottom-img" src="images/mars3.jpg" alt="Horizontal Mars Image">
+
+        <script src="javascript/mars.js"></script>
+
+        <a href="home.html" class="home-link">
+            Return to Home Page
+        </a>
+
+    </body>
+</html>

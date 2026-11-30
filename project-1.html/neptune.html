@@ -1,0 +1,103 @@
+
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Neptune</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/neptune.css">
+    </head>
+
+    <body id="neptune">
+        <!--Navigation bar-->
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="sun.html">Sun</a></li>
+            <li><a href="moon.html">Moon</a></li>
+            <li><a href="mercury.html">Mercury</a></li>
+            <li><a href="venus.html">Venus</a></li>
+            <li><a href="earth.html">Earth</a></li>
+            <li><a href="mars.html">Mars</a></li>
+            <li><a href="jupiter.html">Jupiter</a></li>
+            <li><a href="saturn.html">Saturn</a></li>
+            <li><a href="uranus.html">Uranus</a></li>
+            <li><a href="neptune.html">Neptune</a></li>
+        </ul>
+
+        <!-- Header Flexbox -->
+        <div class="container">
+
+            <div class="page-header">
+                <h1>Neptune</h1>
+                <p>Neptune is the eighth and farthest planet from the Sun in our solar system.</p>
+            </div>
+
+            <div class="header-image">
+                <img src="images/neptune1.jpeg" alt="Picture of Neptune">
+            </div>
+
+        </div>
+
+        <!-- About Neptune -->
+        <h2>About Neptune</h2>
+
+        <p class="p2">
+            Neptune is the eighth planet from the Sun and is known for its
+            deep blue color and extremely strong winds. It is an ice giant
+            and is the farthest planet in our solar system.
+        </p>
+
+        <!-- Neptune rotation section -->
+        <section id="neptune-section">
+
+            <div class="neptune-java">
+
+                <div class="text-content">
+                    <h3>Neptune's Rotation</h3>
+
+                    <p class="p3">
+                        Neptune rotates on its axis approximately once every
+                        16 hours. Although it is extremely far from the Sun,
+                        Neptune has some of the fastest winds in the solar
+                        system, reaching speeds of over 2,000 kilometers
+                        per hour.
+                    </p>
+                </div>
+
+                <div class="neptune-animation">
+                    <h4>Watch Neptune Spin!</h4>
+
+                    <img src="images/neptune-java.png" alt="Planet Neptune"
+                         id="spinningNeptune">
+
+                    <p id="neptune-message">
+                        Click the button to make Neptune spin!
+                    </p>
+
+                    <button id="neptune-spin-button"
+                            onclick="toggleNeptuneSpin()">Spin Neptune</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!--last info section -->
+        <h5>Neptune's Atmosphere</h5>
+
+        <p class="p5">
+            Neptune has an atmosphere made mostly of hydrogen and helium,
+            with a small amount of methane. The methane helps give Neptune
+            its deep blue appearance. Its atmosphere also contains large
+            storms and extremely powerful winds.
+        </p>
+
+        <img class="bottom-img" src="images/neptune-atmo.jpg" alt="Neptune's Atmosphere">
+
+        <script src="javascript/neptune.js"></script>
+
+        <a href="home.html">Return to Home Page</a>
+
+    </body>
+</html>

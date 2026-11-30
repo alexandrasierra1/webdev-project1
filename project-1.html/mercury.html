@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Mercury</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/mercury.css">
+    </head>
+
+    <body id="mercury">
+
+        <!-- Navigation bar -->
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="sun.html">Sun</a></li>
+            <li><a href="moon.html">Moon</a></li>
+            <li><a href="mercury.html">Mercury</a></li>
+            <li><a href="venus.html">Venus</a></li>
+            <li><a href="earth.html">Earth</a></li>
+            <li><a href="mars.html">Mars</a></li>
+            <li><a href="jupiter.html">Jupiter</a></li>
+            <li><a href="saturn.html">Saturn</a></li>
+            <li><a href="uranus.html">Uranus</a></li>
+            <li><a href="neptune.html">Neptune</a></li>
+        </ul>
+
+        <!-- Header Flexbox -->
+        <div class="container">
+
+            <div class="page-header">
+                <h1>Mercury</h1>
+                <p>Mercury is the smallest planet in our solar system and the closest planet to the Sun.</p>
+            </div>
+
+            <div class="header-image">
+                <img src="images/mercury.jpg" alt="Picture of Mercury">
+            </div>
+        </div>
+
+        <!-- About Mercury -->
+        <h2>About Mercury</h2>
+
+        <p class="p2">Mercury is the smallest planet in our solar system
+         and closest to the Sun. It is only slightly larger than Earth's Moon. 
+         Mercury is the fastest planet, zipping around the Sun every 88 Earth 
+         days. Mercury has a very thin atmosphere, which means it cannot retain 
+         heat.
+        </p>
+
+        <!-- Mercury day and night section -->
+        <section id="mercury-section">
+
+            <div class="mercury-java">
+
+                <div class="text-content">
+                    <h3>Day and Night on Mercury</h3>
+                    <p class="p3">Mercury experiences extreme temperature changes 
+                        between day and night. During the day, temperatures can reach 
+                        up to 800 degrees Fahrenheit (427 degrees Celsius). At night, 
+                        temperatures can drop to -330 degrees Fahrenheit (-201 degrees Celsius). 
+                        Its thin atmosphere makes it difficult to retain heat.
+                    </p>
+                </div>
+
+                <div class="mercury-nextfact">
+                    <h4>Day and Night</h4>
+                    <img src="images/mercury1.png" alt="Planet Mercury" class="img2" id="mercury-image">
+                    <p id="mercury-message">Click the button to switch between day and night!</p>
+                    <button onclick="toggleMercuryDayNight()">Switch to Night</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- last info section -->
+        <h5>Mercury's Orbit</h5>
+        <p class="p5">Mercury is the fastest planet in the solar system. 
+            It completes one orbit around the Sun every 88 Earth days. Mercury's 
+            orbit is highly elliptical, which means its distance from the Sun 
+            varies significantly.
+        </p>
+
+        <img class="bottom-img" src="images/mercury-Bimg.jpg" alt="Mercury's Orbit">
+
+        <script src="javascript/mercury.js"></script>
+        <a href="home.html">Return to Home Page</a>
+
+    </body>
+</html>

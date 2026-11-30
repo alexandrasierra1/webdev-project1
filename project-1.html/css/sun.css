@@ -1,0 +1,207 @@
+/* CSS Sun page */
+
+#sun {
+    background-color: #1a0a02;
+}
+
+/* main header */
+
+#sun h1 {
+    font-family: germania-one, sans-serif;
+    font-size: 55px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    letter-spacing: -2px;
+    margin-bottom: 1px;
+    color: #FF6B1A;
+}
+
+/* section headings */
+
+#sun h2 {
+    font-family: germania-one, sans-serif;
+    font-size: 35px;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 30px;
+    letter-spacing: -1px;
+    margin-bottom: 1px;
+    color: #FFD23F;
+}
+
+#sun h3 {
+    font-family: germania-one, sans-serif;
+    font-size: 35px;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 30px;
+    letter-spacing: -1px;
+    margin-bottom: 1px;
+    color: #FFD23F;
+}
+
+#sun h4 {
+    font-family: germania-one, sans-serif;
+    font-size: 35px;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 30px;
+    letter-spacing: -1px;
+    margin-bottom: 1px;
+    color: #FFD23F;
+}
+
+/* paragraphs */
+
+#sun p {
+    font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+    font-size: 18px;
+    text-align: center;
+    color: #d9a878;
+    margin-bottom: 20px;
+}
+
+#sun .p2 {
+    font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+    font-size: 20px;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 30px;
+    color: #d9a878;
+    margin-bottom: 20px;
+}
+
+#sun .p3 {
+    font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+    font-size: 20px;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 30px;
+    color: #d9a878;
+    margin-bottom: 20px;
+}
+
+#sun .p4 {
+    font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+    font-size: 20px;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 30px;
+    color: #d9a878;
+    margin-bottom: 20px;
+}
+
+/* navigation bar */
+#sun ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    background-color: #1a0a02;
+}
+
+#sun ul li a {
+    display: block;
+    color: #d9a878;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 14px;
+    text-decoration: none;
+}
+
+#sun ul li a:hover {
+    background-color: #b64b12;
+}
+
+/* header img */
+
+#sun .img-main {
+    width: 450px;
+    height: 450px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
+/* glowing sun */
+
+#sun-section {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    text-align: center;
+    color: #d9a878;
+}
+
+#sun-section .img-glow {
+    width: 190px;
+    height: 190px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: transform 0.3s filter 0.3s;
+}
+
+
+#sun:hover .img-glow {
+    transform: scale(1.1);
+    
+}
+
+#sun.glowing .img-glow {
+    filter: drop-shadow(0 0 30px #FFD23F);
+    transform: scale(1.2);
+}
+
+#sun-section .sun-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+#sun-section .sun-interactive {
+    flex: 0 0 250px;
+    text-align: center;
+    padding-top: 35px;
+    padding-bottom: 35px;
+    overflow: visible;
+
+}
+
+/* Layers img */
+
+#sun-section .sun-layers {
+    flex: 0 0 500px;
+    text-align: center;
+}
+
+#sun-section .sun-layers img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/*return to home button*/
+#sun a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding-bottom: 30px;
+    color: #d9a878;
+    font-family: Krungthep, sans-serif;
+
+}

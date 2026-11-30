@@ -1,0 +1,100 @@
+#home{
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    justify-content: center; 
+    min-height: 100vh;      
+    margin: 0;              
+    text-align: center;
+    background-color: #0c0c3f;
+}
+
+/* main header */
+
+#home h1 {
+    font-family: germania-one, sans-serif;
+    font-size: 40px;
+    letter-spacing: -2px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+/* intro paragraph */
+#home .intro {
+    font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+    font-size: 18px;
+    color: white;
+    margin-bottom: 30px;
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto 1px auto;
+    padding: 0 30px;
+    margin-bottom: 30px;
+}
+
+#home .solar-img {
+    width: 650px;
+    height: auto;
+    margin-bottom: 30px;
+    
+}
+
+#home .planet-row {
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    gap: 30px; 
+    margin: 15px 0;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#home a {
+    text-decoration: none;
+    color: white;
+    font-family: Krungthep, sans-serif;
+}
+
+/*navigation bar*/
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    background-color: #0c0c3f;
+}
+
+ul li {
+    float: left;
+}
+
+ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 12px 14px;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    background-color: #454791;
+}
+
+/* stars java */
+
+#stars {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.star {
+    position: absolute;
+    background-color: white;
+    border-radius: 50%;
+}

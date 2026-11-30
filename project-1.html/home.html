@@ -1,0 +1,96 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Home Page</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    
+    <body id ="home">
+        <!--home nav bar-->
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="sun.html">Sun</a></li>
+            <li><a href="moon.html">Moon</a></li>
+            <li><a href="mercury.html">Mercury</a></li>
+            <li><a href="venus.html">Venus</a></li>
+            <li><a href="earth.html">Earth</a></li>
+            <li><a href="mars.html">Mars</a></li>
+            <li><a href="jupiter.html">Jupiter</a></li>
+            <li><a href="saturn.html">Saturn</a></li>
+            <li><a href="uranus.html">Uranus</a></li>
+            <li><a href="neptune.html">Neptune</a></li>
+        </ul>
+
+        <div id="stars"> </div>
+        <script src="javascript/stars.js"> </script>
+
+        <!--main header and short intro-->
+        <h1>The Solar System</h1>
+        <p class="intro"> Our Solar System is located in the Milky Way and consists of the Sun, 
+            eight planets, five officially named dwarf planets, hundreds of moons, 
+            and thousands of asteroids and comets. It orbits the center of the galaxy 
+            at about 515,000 mph (828,000 kph) and takes about 230 million years to 
+            complete one orbit around the galactic center. The Solar System formed 
+            roughly 4.5 to 4.6 billion years ago from the collapse of a giant molecular 
+            cloud.
+        </p>
+
+        <img class="solar-img" src="images/solar-system.jpg" alt="Picture of Solar System">
+        
+       
+        <!-- flexbox for pixel planet imgs, first row -->
+        <div class="planet-row row-of-2">
+            <a href="sun.html">Sun</a>
+
+            <a href="moon.html">Moon</a>
+        </div>
+
+        <!-- flexbox for pixel planet imgs, second row -->
+        <div class="planet-row">
+            <a href="mercury.html">
+                <img src="images/mercury.png" alt="Mercury" width="250" height="250"><br>
+                Mercury
+            </a> 
+
+            <a href="venus.html">
+                <img src="images/venus.png" alt="Venus" width="250" height="250"><br>
+                Venus
+            </a>
+
+            <a href="earth.html">
+                <img src="images/earth.png" alt="Earth" width="250" height="250"><br>
+                Earth
+            </a>
+
+            <a href="mars.html">
+                <img src="images/mars.png" alt="Mars" width="250" height="250"><br>
+                Mars
+            </a>
+        </div>
+
+        <!-- flexbox for pixel planet imgs, third row -->
+        <div class="planet-row">
+            <a href="jupiter.html">
+                <img src="images/jupiter.png" alt="Jupiter" width="250" height="250"><br>
+                Jupiter
+            </a> 
+
+            <a href="saturn.html">
+                <img src="images/saturn.png" alt="Saturn" width="250" height="250"><br>
+                Saturn
+            </a>
+            
+            <a href="uranus.html">
+                <img src="images/uranus.png" alt="Uranus" width="250" height="250"><br>
+                Uranus
+            </a>
+            
+            <a href="neptune.html">
+                <img src="images/neptune.png" alt="Neptune" width="250" height="250"><br>
+                Neptune
+            </a>
+        </div>
+        
+    </body>
+</html>

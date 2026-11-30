@@ -1,0 +1,102 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Uranus</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/uranus.css">
+    </head>
+
+    <body id="uranus">
+
+        <!-- Navigation bar -->
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="sun.html">Sun</a></li>
+            <li><a href="moon.html">Moon</a></li>
+            <li><a href="mercury.html">Mercury</a></li>
+            <li><a href="venus.html">Venus</a></li>
+            <li><a href="earth.html">Earth</a></li>
+            <li><a href="mars.html">Mars</a></li>
+            <li><a href="jupiter.html">Jupiter</a></li>
+            <li><a href="saturn.html">Saturn</a></li>
+            <li><a href="uranus.html">Uranus</a></li>
+            <li><a href="neptune.html">Neptune</a></li>
+        </ul>
+
+        <!-- Header and short intro-->
+        <h1>Uranus</h1>
+
+        <p class="intro">
+            Uranus is an ice giant known for its unusual sideways rotation
+            and beautiful blue-green appearance.
+        </p>
+
+        <img class="intro-img" src="images/uranus-main.webp" alt="Picture of Uranus">
+
+        <!-- About Uranus -->
+        <h2>About Uranus</h2>
+
+        <p class="p2">
+            Uranus is the seventh planet from the Sun and is known for its
+            unique tilt, which causes it to rotate on its side. It is an
+            ice giant and has a faint ring system and numerous moons.
+            Uranus has a blue-green color because of the methane gas in
+            its atmosphere, which absorbs red light.
+        </p>
+
+        <!-- Uranus tilt feature and image -->
+        <section id="uranus-section">
+
+            <div class="uranus-container">
+
+                <!-- Tilt feature on the left -->
+                <div class="uranus-text">
+
+                    <h3>Why Does Uranus Rotate on Its Side?</h3>
+
+                    <p>
+                        Uranus has an extreme axial tilt of about 98 degrees.
+                        This means that instead of rotating upright like most
+                        planets, Uranus spins almost completely on its side.
+                        Click the button to see its tilt!
+                    </p>
+
+                    <button onclick="tiltUranus()">
+                        Tilt Uranus
+                    </button>
+
+                    <p id="uranus-message">
+                        Click the button to tilt Uranus!
+                    </p>
+
+                </div>
+
+                <!-- Image on the right -->
+                <div class="uranus-image">
+                    <img id="uranus-planet" src="images/uranus1.png" alt="Planet Uranus">
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- last info paragraph -->
+        <h4>Uranus's Orbit</h4>
+
+        <p class="p4">
+            Uranus is the seventh planet from the Sun and takes about
+            84 Earth years to complete one orbit. Because of its unusual
+            tilt, each pole experiences approximately 42 years of sunlight
+            followed by 42 years of darkness during its orbit.
+        </p>
+        <img class="bottom-img" src="images/uranus-rings.jpeg" alt="Uranus Rings">
+
+        <a href="home.html" class="home-link">
+            Return to Home Page
+        </a>
+
+        <script src="javascript/uranus.js"></script>
+
+    </body>
+</html>

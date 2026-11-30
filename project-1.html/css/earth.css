@@ -1,0 +1,209 @@
+/* CSS Earth page */
+
+#earth {
+    background-color: #f3f7f2;
+}
+
+/* main heading */
+
+#earth h1 {
+    font-family: Fraunces, serif;
+    font-size: 55px;
+    letter-spacing: -2px;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #1a936f;
+}
+
+/* section headings */
+
+#earth h2 {
+    font-family: germania-one, sans-serif;
+    font-size: 35px;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto 1px auto;
+    padding: 0 30px;
+    letter-spacing: -1px;
+    color: #0b6b8c;
+}
+
+#earth h3 {
+    font-family: germania-one, sans-serif;
+    font-size: 25px;
+    letter-spacing: -1px;
+    margin-bottom: 1px;
+    color: #0b6b8c;
+}
+
+#earth h4 {
+    font-family: germania-one, sans-serif;
+    font-size: 35px;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto 1px auto;
+    padding: 0 30px;
+    letter-spacing: -1px;
+    color: #0b6b8c;
+}
+
+/* Paragraphs */
+
+#earth p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    color: #0b3d34;
+    margin-bottom: 20px;
+}
+
+#earth .intro {
+    text-align: center;
+    margin: 0 auto 30px auto;
+    padding: 0 30px;
+}
+
+#earth .p2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto 30px auto;
+    padding: 0 30px;
+    color: #0b3d34;
+}
+
+#earth .p4 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto 30px auto;
+    padding: 0 30px;
+    color: #0b3d34;
+}
+
+/* header image */
+
+#earth .intro-img {
+    width: 450px;
+    height: 450px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    margin-top: -20px;
+}
+
+
+/* Navigation bar */
+
+#earth ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    background-color: #f3f7f2;
+}
+
+#earth ul li a {
+    display: block;
+    text-align: center;
+    font-family: Krungthep, sans-serif;
+    font-size: 16px;
+    text-decoration: none;
+    color: #0b3d34;
+    padding: 12px 14px;
+}
+
+#earth ul li a:hover {
+    background-color: #b0d6c1;
+}
+
+/* Flexbox layout */
+
+#earth .earth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+#earth .earth-text {
+    flex: 1;
+    max-width: 500px;
+    text-align: left;
+    margin-left: 100px;
+}
+
+#earth .earth-image {
+    flex: 1;
+    text-align: center;
+}
+
+#earth .earth-image img {
+    width: 400px;
+    height: 300px;
+    object-fit: contain;
+}
+
+#earth .earth-interactive {
+    flex: 0 1 500px;
+    text-align: center;
+}
+
+/* Read More button */
+
+#earth #readMoreBtn {
+    background-color: #0b6b8c;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#earth #readMoreBtn:hover {
+    background-color: #0b3d34;
+}
+
+/* expanded information */
+
+#earth #earthInfo {
+    text-align: left;
+    margin-top: 20px;
+}
+
+#earth #earthInfo h3 {
+    font-family: germania-one, sans-serif;
+    font-size: 24px;
+    text-align: left;
+}
+
+#earth #earthInfo p {
+    font-size: 17px;
+}
+
+/* hides information until clicked */
+
+#earth .hidden {
+    display: none;
+}
+
+/* Return to Home Page */
+
+#earth .home-link {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding-bottom: 30px;
+    color: #0b3d34;
+    font-family: Krungthep, sans-serif;
+}

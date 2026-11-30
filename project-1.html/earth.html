@@ -1,0 +1,127 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Earth</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/earth.css">
+    </head>
+
+    <body id="earth">
+
+        <!-- Navigation bar -->
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="sun.html">Sun</a></li>
+            <li><a href="moon.html">Moon</a></li>
+            <li><a href="mercury.html">Mercury</a></li>
+            <li><a href="venus.html">Venus</a></li>
+            <li><a href="earth.html">Earth</a></li>
+            <li><a href="mars.html">Mars</a></li>
+            <li><a href="jupiter.html">Jupiter</a></li>
+            <li><a href="saturn.html">Saturn</a></li>
+            <li><a href="uranus.html">Uranus</a></li>
+            <li><a href="neptune.html">Neptune</a></li>
+        </ul>
+
+        <h1>The Earth</h1>
+
+        <p class="intro">
+            Earth is our home planet, with diverse ecosystems,
+            abundant water, and the conditions needed to support life.
+        </p>
+
+        <img class="intro-img" src="images/intro-earth.avif" alt="Header Image of Earth"> 
+
+        <!-- About Earth -->
+        <h2>About Earth</h2>
+
+        <p class="p2">
+            Earth is the third planet from the Sun and the only known
+            planet to support life. It has a diverse climate, abundant
+            water, and a rich variety of ecosystems. It is the fifth-largest 
+            planet in the Solar System, being the largest of the terrestrial planets.
+        </p>
+
+        <!-- earth layers and java feature -->
+        <section class="earth-section">
+
+            <div class="earth-container">
+
+                <!-- text and toggle on the left -->
+                <div class="earth-text">
+
+                    <h3>Layers of the Earth</h3>
+
+                    <p>
+                        The Earth is composed of several layers: the crust,
+                        mantle, outer core, and inner core. Each layer has
+                        distinct properties and plays a big role in
+                        the planet's geology and magnetic field.
+                    </p>
+
+                    <button id="readMoreBtn" onclick="toggleInfo()">
+                        Read More
+                    </button>
+
+                    <div id="earthInfo" class="hidden">
+
+                        <h3>Crust</h3>
+                        <p>
+                            The crust is the outermost layer, where we live.
+                            The mantle lies beneath the crust and is made of
+                            solid rock that flows slowly.
+                        </p>
+
+                        <h3>Mantle</h3>
+                        <p>
+                            The mantle is the largest layer of the Earth,
+                            making up about 84% of the planet's volume.
+                        </p>
+
+                        <h3>Outer Core</h3>
+                        <p>
+                            The outer core is a layer of molten metal,
+                            primarily iron and nickel. Its movement generates
+                            Earth's magnetic field.
+                        </p>
+
+                        <h3>Inner Core</h3>
+                        <p>
+                            The inner core is a solid sphere composed mainly
+                            of iron and nickel. It is extremely hot.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Image on the right -->
+                <div class="earth-image">
+                    <img src="images/earth-layers.png" alt="Planet Earth">
+                </div>
+
+            </div>
+
+        </section>
+
+        <!--last paragraph-->
+        <h4>Orbit and Rotation</h4>
+
+        <p class="p4">The Earth makes a complete rotation on its axis once 
+            every 23.9 hours. It takes Earth 265,25 days to complete one trip 
+            around the Sun. In order for calendars to maintain their consistency 
+            with this orbit, every 4 years one day is added, this is called a leap 
+            day and leap year. Earth's orbital speed averages 29.78 km/s (107,208 km/h; 
+            66,616 mph), which is fast enough to cover the planet's diameter in 7 minutes
+            and the distance to the Moon in 4 hours
+        </p>
+        
+        <a href="home.html" class="home-link">
+            Return to Home Page
+        </a>
+
+        <script src="javascript/earth.js"></script>
+
+    </body>
+</html>

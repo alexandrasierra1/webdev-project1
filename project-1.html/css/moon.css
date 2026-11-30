@@ -1,0 +1,195 @@
+/* CSS Moon page */
+
+#moon {
+    background-color: white;
+}
+
+/* Main heading */
+
+#moon h1 {
+    font-family: germania-one;
+    font-size: 55px;
+    color: black;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Section headings */
+
+#moon h2 {
+    font-family: germania-one;
+    font-size: 35px;
+    color: black;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto 1px auto;
+    padding: 0 30px;
+}
+
+
+#moon h4 {
+    font-family: germania-one;
+    font-size: 35px;
+    color: black;
+    text-align: left;
+
+}
+
+#moon h3 {
+    font-family: germania-one;
+    font-size: 25px;
+    text-align: left;
+    color: black;
+}
+
+#moon h5 {
+    font-family: germania-one;
+    font-size: 35px;
+    color: black;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto 1px auto;
+    padding: 0 30px;
+}
+
+/* Paragraphs */
+
+#moon p {
+    font-family: Georgia;
+    font-size: 18px;
+    color: gray;
+}
+
+#moon .intro {
+    text-align: center;
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 30px;
+    margin-bottom: 5px;
+}
+
+#moon .p2,
+#moon .p4 {
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 30px;
+}
+
+#moon .p4 {
+    padding-bottom: 20px;
+}
+
+/* Navigation bar */
+
+#moon ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: white;
+}
+
+#moon ul li a {
+    display: block;
+    font-family: Krungthep;
+    font-size: 16px;
+    color: black;
+    text-align: center;
+    padding: 10px 15px;
+    text-decoration: none;
+}
+
+#moon ul li a:hover {
+    background-color: #cccccc;
+}
+
+/* Intro Image */
+
+#moon .intro-img {
+    width: 450px;
+    height: 450px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+    margin-top: -20px;
+    margin-bottom: -10px;
+}
+
+
+/* flexbox layout */
+
+#moon .moon-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+}
+
+#moon .moon-text {
+    flex: 1;
+    max-width: 500px;
+    text-align: left;
+    margin-left: 100px;
+}
+
+#moon .moon-image {
+    flex: 1;
+    text-align: center;
+}
+
+#moon .moon-image img {
+    width: 400px;
+    height: 400px;
+    object-fit: contain;
+}
+
+/* Show and Hide Button */
+
+#moon button {
+    background-color: #555555;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-family: Georgia;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#moon button:hover {
+    background-color: #222222;
+}
+
+/* hidden info */
+
+#moon #moon-info {
+    margin-top: 20px;
+    text-align: left;
+}
+
+#moon #moon-info h4 {
+    text-align: left;
+    font-size: 25px;
+}
+
+#moon .hidden {
+    display: none;
+}
+
+/* Home Link */
+
+#moon .home-link {
+    display: block;
+    text-align: center;
+    color: black;
+    font-family: Krungthep;
+    margin: 30px;
+    text-decoration: none;
+}
+

@@ -1,0 +1,180 @@
+/* CSS Venus page */
+
+#venus {
+    background-color: #f5dea0;
+}
+
+/* Main header */
+#venus h1 {
+    font-family: Garamond, serif;
+    font-size: 50px;
+    letter-spacing: -2px;
+    margin-bottom: 1px;
+    color: #7a5a1a;
+    /*padding : 40px 20px;
+    background-color: #fcdeaa;*/
+}
+
+/* section header */
+#venus h2 {
+    font-family: Garamond, serif;
+    color: #4d380f;
+    font-size: 30px;
+    text-align: left;
+    max-width: 750px;
+    margin: 0 auto 20px auto;
+    padding: 0 30px;
+    margin-bottom: 5px;
+}
+
+#venus h3 {
+    font-family: Garamond, serif;
+    color: #4d380f;
+    font-size: 30px;
+    margin-bottom: -10px;
+}
+
+#venus h5 {
+    font-family: Garamond, serif;
+    color: #4d380f;
+    font-size: 30px;
+    text-align: left;
+    max-width: 750px;
+    margin: 0 auto 20px auto;
+    padding: 0 30px;
+    margin-bottom: 5px;
+}
+
+/* paragraphs */
+#venus p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    color: #3a2400;
+    margin-bottom: 20px;
+}
+
+#venus .p2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    text-align: left;
+    max-width: 750px;
+    margin: 0 auto 20px auto;
+    padding: 0 30px;
+    color: #3a2400;
+}
+
+#venus .p3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    color: #3a2400;
+}
+
+#venus .p5 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    text-align: left;
+    max-width: 750px;
+    margin: 0 auto 20px auto;
+    padding: 0 30px;
+    color: #3a2400;
+}
+
+/*navigation bar*/
+#venus ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #f5dea0;
+} 
+
+#venus ul li a {
+    display: block;
+    color: #3a2400;
+    text-align: center;
+    padding: 12px 14px;
+    text-decoration: none;
+}   
+
+#venus ul li a:hover {
+    background-color: #c1ab62;
+}
+
+/*header flexbox*/
+
+#venus .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 30px;
+}
+
+#venus .page-header {
+    flex: 1;
+    text-align: left;
+    max-width: 500px;
+}
+
+#venus .header-image img {
+    width: 350px;
+    height: auto;
+}
+
+#venus-section 
+{
+    padding: 30px;
+    color: #0b3d34;
+}
+
+#venus .img2 {
+    width: 150px;
+    cursor: pointer;
+    transition: transform 0.3s, filter 0.3s;
+    
+}
+
+/* java facts */
+
+#venus .venus-java {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1px;
+    margin-top: -20px;
+}
+
+#venus .text-content {
+    flex: 0 1 500px;
+    max-width: 500px;
+    text-align: left;
+    margin-top: -30px;
+}
+
+#venus .venus-nextfact {
+    flex: 0 1 250px;
+    text-align: center;
+}
+
+/* bottom image */
+
+#venus .bottom-img {
+    display: block;
+    width: 550px;
+    height: 250px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+/* return to home page */
+
+#venus a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #3a2400;
+    font-family: Krungthep, sans-serif;
+    padding-bottom: 30px;
+}

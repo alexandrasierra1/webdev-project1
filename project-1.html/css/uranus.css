@@ -1,0 +1,189 @@
+/* CSS Uranus page */
+
+#uranus {
+    background-color: #0a1a1c;
+    text-align: center;
+}
+
+/* Main heading */
+
+#uranus h1 {
+    font-family: germania-one, sans-serif;
+    font-size: 40px;
+    letter-spacing: -2px;
+    margin-bottom: 10px;
+    color: #7fd8cf;
+}
+
+/* section headings */
+
+#uranus h2 {
+    font-family: germania-one, sans-serif;
+    font-size: 30px;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto 1px auto;
+    padding: 0 30px;
+    letter-spacing: -1px;
+    color: #7fa8a3;
+}
+
+#uranus h3 {
+    font-family: germania-one, sans-serif;
+    font-size: 25px;
+    letter-spacing: -1px;
+    margin-bottom: 1px;
+    color: #7fa8a3;
+}
+
+#uranus h4 {
+    font-family: germania-one, sans-serif;
+    font-size: 30px;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto 1px auto;
+    padding: 0 30px;
+    letter-spacing: -1px;
+    color: #7fa8a3;
+}
+
+/* Paragraphs */
+
+#uranus p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    color: #e5fbf8;
+    margin-bottom: 20px;
+}
+
+#uranus .intro {
+    text-align: center;
+    margin: 0 auto 30px auto;
+    padding: 0 30px;
+}
+
+#uranus .p2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto 30px auto;
+    padding: 0 30px;
+    color: #e5fbf8;
+}
+
+#uranus .p4 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto 30px auto;
+    padding: 0 30px;
+    color: #e5fbf8;
+}
+
+/* Navigation bar */
+
+#uranus ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    background-color: #0a1a1c;
+}
+
+#uranus ul li a {
+    font-family: Krungthep, sans-serif;
+    font-size: 16px;
+    text-decoration: none;
+    color: #e5fbf8;
+    padding: 10px 15px;
+}
+
+#uranus ul li a:hover {
+    background-color: #7fa8a3;
+}
+
+/* Header image */
+
+#uranus .intro-img {
+    width: 450px;
+    height: 450px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    margin-top: -50px;
+}
+
+/* Flexbox layout */
+
+#uranus .uranus-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+#uranus .uranus-text {
+    flex: 1;
+    max-width: 500px;
+    text-align: left;
+    margin-left: 100px;
+}
+
+#uranus .uranus-image {
+    flex: 1;
+    text-align: center;
+}
+
+#uranus .uranus-image img {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+
+/* Tilt Button */
+
+#uranus .uranus-text button {
+    background-color: #7fa8a3;
+    color: #0a1a1c;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-family: Krungthep, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#uranus .uranus-text button:hover {
+    background-color: #7fd8cf;
+}
+
+/* Bottom img */
+#uranus .bottom-img {
+    display: block;
+    width: 550px;
+    height: 250px;
+    object-fit: contain;
+    margin: 0 auto;
+    padding-bottom: 30px;
+}
+
+/* Return to Home Page */
+
+#uranus .home-link {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding-bottom: 30px;
+    color: #e5fbf8;
+    font-family: Krungthep, sans-serif;
+}
